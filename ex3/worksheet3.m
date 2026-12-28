@@ -34,6 +34,9 @@ dG = @(x) 3*x^2;
 root = newton(1, G, dG);
 fprintf("b) Newton root = %.10f, residual = %.2e\n", root, abs(G(root)));
 
+%% c) Implicit Euler implementation
+% See impl_euler.m.
+
 %% d) Implicit Euler for the Dahlquist test equation
 f_impl = @(x) lambda * x;
 df_impl = @(x) lambda;
